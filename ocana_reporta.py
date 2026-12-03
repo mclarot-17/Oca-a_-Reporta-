@@ -319,10 +319,10 @@ class Aplicacion:
         ubicacion = self.ubicacion.get().strip()
         descripcion = self.descripcion.get().strip()
 
-        if not nombre or not documento or not ubicacion or not descripcion:
+       if not documento.isdigit():
             messagebox.showwarning(
-                "Campos incompletos",
-                "Por favor complete todos los campos."
+                "Documento inválido",
+                "El documento debe contener solo números."
             )
             return
 
